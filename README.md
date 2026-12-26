@@ -65,7 +65,7 @@ In public mode, the scans come from the server, not from the visitor's computer.
 | Closed | The computer answered, but nothing is listening on that port |
 | Filtered | There was no clear answer, often because of a firewall |
 
-If closed ports show up as filtered, try a longer timeout. The timeout can be from 0.05 to 10 seconds.
+The default timeout is 4 seconds, because Windows can take over a second to report a closed port. You can set it from 0.05 to 10 seconds. A shorter timeout is faster, but closed ports may show up as filtered.
 
 ## Limitations
 

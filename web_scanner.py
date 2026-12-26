@@ -180,6 +180,7 @@ class Handler(BaseHTTPRequestHandler):
         if not parts:
             page = PAGE.replace("__COMMON__", COMMON_PORTS_TEXT)
             page = page.replace("__ALLOWED__", json.dumps(sorted(ALLOWED_TARGETS)))
+            page = page.replace("__TIMEOUT__", str(DEFAULT_TIMEOUT))
             body = page.encode()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -332,7 +333,7 @@ PAGE = r"""<!DOCTYPE html>
       </div>
       <div>
         <label for="timeout">TIMEOUT (S)</label>
-        <input id="timeout" class="mono" value="1.0">
+        <input id="timeout" class="mono" value="__TIMEOUT__">
       </div>
     </div>
     <div class="actions">

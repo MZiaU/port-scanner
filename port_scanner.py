@@ -46,7 +46,7 @@ from datetime import datetime     # timestamps for the saved report
 # ---------------------------------------------------------------------------
 # Settings you can tweak
 # ---------------------------------------------------------------------------
-DEFAULT_TIMEOUT = 1.0   # seconds to wait for a port to answer before calling it "filtered"
+DEFAULT_TIMEOUT = 4.0   # seconds to wait for an answer (Windows can take over 1s to report "refused")
 BANNER_TIMEOUT = 2.0    # seconds to wait for a service to send its banner
 MAX_THREADS = 200       # how many ports are tested at the same time
 MAX_BANNER_LEN = 120    # cut long banners so the results stay readable
